@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WS Marcenaria - Móveis Planejados e Sob Medida</title>
+  
+  <!-- SEO -->
+  <meta name="description" content="WS Marcenaria - Móveis planejados e sob medida. Transformamos madeira em arte com design exclusivo, qualidade premium e atendimento personalizado.">
+  <meta name="keywords" content="marcenaria, móveis planejados, móveis sob medida, design de interiores, decoração personalizada, reformas, WS Marcenaria">
+  <meta name="author" content="WS Marcenaria">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="styles/img/logo.png">
+
+  <!-- Font Awesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" role="navigation">
+  <div class="navbar-container">
+    <div class="logo">WS Marcenaria</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Serviços</a></li>
+      <li><a href="#sobre">Sobre Nós</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#testimonials">Depoimentos</a></li>
+      <li><a href="#blog">Dicas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Abrir menu de navegação">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Botão WhatsApp fixo -->
+<a
+  href="https://wa.me/5511951498948?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener"
+  aria-label="Fale conosco no WhatsApp"
+>
+  <!-- Ícone SVG do WhatsApp (sem dependências externas) -->
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+    <path fill="#fff" d="M19.11 17.24c-.29-.17-1.68-.9-1.94-1.01-.26-.1-.45-.16-.64.17-.19.33-.74 1.01-.91 1.21-.17.2-.34.23-.63.06-.29-.17-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.15-.62.15-.15.33-.39.49-.58.17-.2.22-.33.33-.56.11-.23.06-.42-.03-.59-.09-.17-.64-1.55-.88-2.13-.23-.56-.47-.49-.64-.49-.16 0-.35-.02-.54-.02s-.49.07-.75.35c-.26.29-1 1-1 2.45 0 1.45 1.03 2.85 1.17 3.05.15.2 2.02 3.08 4.9 4.32 1.84.8 2.56.87 3.48.73.56-.09 1.68-.69 1.92-1.35.24-.66.24-1.22.17-1.35-.07-.13-.26-.2-.55-.36z"/>
+    <path fill="#fff" d="M16 3C8.82 3 3 8.82 3 16c0 2.29.61 4.45 1.68 6.32L3 29l6.85-1.8C11.64 28.26 13.75 29 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.65c-2.05 0-3.95-.59-5.54-1.6l-.4-.25-4.07 1.07 1.09-3.97-.26-.41A10.62 10.62 0 0 1 5.35 16c0-5.88 4.77-10.65 10.65-10.65S26.65 10.12 26.65 16 21.88 26.65 16 26.65z"/>
+  </svg>
+</a>
+<!-- Banner -->
+<section id="home" class="banner-section">
+  <img src="styles/img/banner.png" alt="Banner WS Marcenaria mostrando móveis planejados" loading="eager">
+  <div class="banner-content">
+    <h1>Bem-vindo à WS Marcenaria</h1>
+    <p>Tradição que se renova em cada projeto.</p>
+    <a href="#galeria" class="btn-banner">Ver Galeria</a>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="services" class="services-section">
+  <h2>Serviços</h2>
+  <h3>"Oferecemos soluções completas em marcenaria, unindo criatividade, qualidade e personalização para transformar seu espaço."</h3>
+  <br>
+  <div class="services-container">
+    <div class="service-card">
+      <i class="fas fa-hammer" aria-hidden="true"></i>
+      <h3>Design de Interiores</h3>
+      <p>Transformamos espaços com criatividade e funcionalidade.</p>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-chair" aria-hidden="true"></i>
+      <h3>Decoração Personalizada</h3>
+      <p>Ambientes planejados de acordo com seu estilo e necessidade.</p>
+    </div>
+    <div class="service-card">
+      <i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
+      <h3>Reformas e Renovação</h3>
+      <p>Atualizamos seu espaço com soluções modernas e práticas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre Nós -->
+<section id="sobre" class="sobre-nos-section">
+  <div class="flex-container">
+    <div class="sobre-texto">
+      <h2>Sobre Nós</h2>
+      <div class="decorative-line"></div>
+      <h3>Transformando madeira em arte</h3>
+      <p>Somos especialistas em marcenaria premium, criando móveis e projetos personalizados que unem funcionalidade e design exclusivo.</p>
+      <ul class="marcenaria-destaques">
+        <li><i class="fas fa-check"></i> Qualidade premium</li>
+        <li><i class="fas fa-check"></i> Design exclusivo</li>
+        <li><i class="fas fa-check"></i> Atendimento personalizado</li>
+      </ul>
+      <a href="https://wa.me/5511951498948?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento" target="_blank" class="btn animate-btn" aria-label="Fazer orçamento pelo WhatsApp">Faça um orçamento</a>
+    </div>
+    <div class="sobre-img">
+      <img src="styles/img/equipe.png" alt="Equipe de profissionais da WS Marcenaria" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!--Nossa Missão e visão-->
+
+<section id="valores" class="valores-section">
+      <h2>Nossa Essência</h2>
+    <div class="cards">
+      <!-- Missão -->
+      <div class="card missao">
+        <div class="icon">
+          <!-- Ícone alvo (missão) -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="6"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>
+        </div>
+        <h3>Nossa Missão</h3>
+        <p>
+          Entregar móveis e soluções personalizadas com qualidade,
+          design e funcionalidade, transformando ambientes em espaços
+          únicos que refletem a identidade de cada cliente.
+        </p>
+      </div>
+
+      <!-- Visão -->
+      <div class="card visao">
+        <div class="icon">
+          <!-- Ícone olho (visão) -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </div>
+        <h3>Nossa Visão</h3>
+        <p>
+          Ser referência em marcenaria sob medida na região, reconhecida
+          pela inovação, excelência no atendimento e compromisso com a
+          sustentabilidade.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- Galeria -->
+<section id="galeria" class="cards-section">
+  <h2 class="section-title">Galeria</h2>
+  <h3>"Conheça de perto a beleza e a funcionalidade do nosso trabalho."</h3>
+  <br>
+  <div class="cards-container">
+    <div class="card" data-images='["styles/img/cozinha1.png","styles/img/cozinha2.png"]'>
+      <img src="styles/img/cozinha1.png" alt="Cozinha planejada" loading="lazy">
+      <div class="card-content"><h3>Galeria Cozinhas</h3><p>Clique para abrir</p></div>
+    </div>
+    <div class="card" data-images='["styles/img/sala1.png","styles/img/sala2.png"]'>
+      <img src="styles/img/sala1.png" alt="Sala planejada" loading="lazy">
+      <div class="card-content"><h3>Galeria Salas</h3><p>Clique para abrir</p></div>
+    </div>
+    <div class="card" data-images='["styles/img/quarto1.png","styles/img/quarto2.png"]'>
+      <img src="styles/img/quarto1.png" alt="Quarto planejado" loading="lazy">
+      <div class="card-content"><h3>Galeria Quartos</h3><p>Clique para abrir</p></div>
+    </div>
+    <div class="card" data-images='["styles/img/escritorio1.png","styles/img/escritorio2.png"]'>
+      <img src="styles/img/escritorio1.png" alt="Escritório planejado" loading="lazy">
+      <div class="card-content"><h3>Galeria Escritórios</h3><p>Clique para abrir</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal da Galeria -->
+<div class="frame-modal" id="frameModal" role="dialog" aria-modal="true" aria-label="Visualizador de imagens">
+  <button class="close-frame" id="closeFrame" aria-label="Fechar">&times;</button>
+  <button class="arrow left" id="prev" aria-label="Imagem anterior">&#10094;</button>
+  <button class="arrow right" id="next" aria-label="Próxima imagem">&#10095;</button>
+  <div class="frame-content">
+    <img id="frameImage" src="" alt="Imagem da galeria ampliada">
+  </div>
+</div>
+
+<!-- Projetos em Destaque -->
+<section id="projetos" class="projetos-section">
+  <h2>✨ Projetos em Destaque</h2>
+  <p class="subtitulo">Alguns dos trabalhos que mais marcaram nossa trajetória</p>
+
+  <div class="projetos-container">
+    <!-- Projeto 1 -->
+    <div class="projeto-card">
+      <img src="styles/img/image.png" alt="Cozinha planejada sob medida" loading="lazy">
+      <div class="projeto-content">
+        <h3>Cozinha Premium</h3>
+        <p>
+          Projeto de cozinha planejada com iluminação embutida, 
+          aproveitamento total do espaço e acabamento sofisticado em MDF laqueado.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projeto 2 -->
+    <div class="projeto-card">
+      <img src="styles/img/image(1).png" alt="Sala planejada com estante sob medida" loading="lazy">
+      <div class="projeto-content">
+        <h3>Sala Moderna</h3>
+        <p>
+          Estante sob medida para sala de estar, integrando design minimalista 
+          e funcionalidade para acomodar TV, livros e decoração.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projeto 3 -->
+    <div class="projeto-card">
+      <img src="styles/img/image(2).png" alt="Quarto planejado" loading="lazy">
+      <div class="projeto-content">
+        <h3>Quarto Aconchegante</h3>
+        <p>
+          Armário planejado com portas de correr e iluminação em LED, 
+          combinando praticidade e elegância.
+        </p>
+      </div>
+    </div>
+  </div>
+
+   <!-- Chamada para ação -->
+  <div class="cta-projetos">
+    <h3>Gostou do que viu?</h3>
+    <p>Transforme seu espaço com a WS Marcenaria. Solicite já um orçamento sem compromisso!</p>
+    <a href="https://wa.me/5511951498948?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20móveis%20sob%20medida." 
+       target="_blank" class="btn-cta">💬 Solicitar Orçamento</a>
+  </div>
+</section>
+
+
+<!-- Depoimentos -->
+<section id="testimonials" class="testimonials">
+  <div class="container-testimonials">
+    <h2>O que nossos clientes dizem</h2>
+    <p>Veja alguns depoimentos de clientes satisfeitos com a WS Marcenaria.</p>
+  </div>
+
+  <!-- Card geral do carrossel -->
+  <div class="testimonial-card">
+    <div class="carousel-track">
+      <div class="testimonial-slide active">
+        <p>“A WS Marcenaria transformou meu projeto em realidade! Atendimento excelente, prazo cumprido e a qualidade da madeira é impecável. Ficamos muito satisfeitos com os móveis planejados da nossa cozinha.”</p>
+        <div class="cliente-info">
+          <img src="styles/img/mulher1.png" alt="Cliente Ana Paula" loading="lazy">
+          <div>
+            <h4>Ana Paula</h4>
+            <span>São Paulo, SP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>“Profissionais de confiança, dedicados e detalhistas. O armário sob medida ficou perfeito e aproveitou cada espaço do quarto. Recomendo sem dúvidas!”</p>
+        <div class="cliente-info">
+          <img src="styles/img/homem1.png" alt="Cliente Ricardo Oliveira" loading="lazy">
+          <div>
+            <h4>Ricardo Oliveira</h4>
+            <span>Itaquera, SP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>“Eu amei o resultado! A WS Marcenaria conseguiu unir beleza e praticidade nos móveis da minha sala."</p>
+        <div class="cliente-info">
+          <img src="styles/img/mulher2.png" alt="Cliente Maria Barbosa" loading="lazy">
+          <div>
+            <h4>Maria Barbosa</h4>
+            <span>Guarulhos, SP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--Blog-->
+<section id="blog" class="blog-section">
+    <h2>Dicas de Marcenaria</h2>
+    <div class="blog-cards">
+  <div class="card">
+    <img src="styles/img/blog1.png" alt="Escolha de móveis">
+    <div class="card-content">
+      <h3>Como escolher móveis de qualidade</h3>
+      <p>Nem todo móvel bonito é realmente durável.</p>
+      <div class="extra">
+        <p>👉 Prefira móveis feitos de madeira maciça ou MDF de alta densidade. Verifique o acabamento, se as gavetas deslizam bem e se as portas não ficam desalinhadas.</p>
+      </div>
+      <a class="toggle-btn">Ler mais</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="styles/img/blog2.png" alt="Cuidados na compra de móveis">
+    <div class="card-content">
+      <h3>Cuidados antes da compra</h3>
+      <p>Comprar sem medir pode ser um erro caro.</p>
+      <div class="extra">
+        <p>👉 Meça o espaço do ambiente e considere portas e corredores por onde o móvel vai passar. Se o espaço for pequeno, móveis planejados são uma ótima solução.</p>
+      </div>
+      <a class="toggle-btn">Ler mais</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="styles/img/blog3.png" alt="Manutenção de móveis">
+    <div class="card-content">
+      <h3>Manutenção dos móveis</h3>
+      <p>Com os cuidados certos, seus móveis duram muito mais.</p>
+      <div class="extra">
+        <p>👉 Evite contato direto com água. Limpe apenas com pano macio e seco, e use cera ou óleo de peroba para proteger a madeira e manter o brilho.</p>
+      </div>
+      <a class="toggle-btn">Ler mais</a>
+    </div>
+  </div>
+</div>
+
+</section>
+
+
+
+<!--Faq-->
+
+<section id="faq" class="faq">
+  <h2>❓ Perguntas Frequentes</h2>
+  
+  <div class="faq-item">
+    <button class="faq-question">🪚 Vocês fazem móveis sob medida?</button>
+    <div class="faq-answer">
+      <p>Sim! Desenvolvemos projetos personalizados de acordo com o espaço, estilo e necessidade de cada cliente.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">📦 Qual é o prazo médio de entrega?</button>
+    <div class="faq-answer">
+      <p>O prazo varia conforme a complexidade do projeto, mas normalmente fica entre <strong>30 a 60 dias</strong> após a aprovação do orçamento e do projeto.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">🌳 Trabalham com quais tipos de madeira?</button>
+    <div class="faq-answer">
+      <p>Utilizamos MDF, MDP, compensado, madeira maciça e outros materiais, sempre escolhidos conforme o projeto e a durabilidade desejada.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">🛠️ Vocês oferecem garantia nos móveis?</button>
+    <div class="faq-answer">
+      <p>Sim. Todos os móveis possuem <strong>garantia contra defeitos de fabricação</strong> e seguimos padrões de qualidade em cada etapa.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">📐 É possível solicitar apenas o projeto sem a fabricação?</button>
+    <div class="faq-answer">
+      <p>Sim! Também oferecemos <strong>projetos em 3D</strong> e assessoria para execução.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">🔧 Fazem reformas ou ajustes em móveis já existentes?</button>
+    <div class="faq-answer">
+      <p>Depende do estado e do tipo de móvel. Em alguns casos realizamos ajustes, restaurações e modificações.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">💰 Como funciona o orçamento?</button>
+    <div class="faq-answer">
+      <p>O orçamento é <strong>gratuito</strong>. Basta enviar as medidas do ambiente ou agendar uma visita técnica para avaliação detalhada.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">💳 Vocês parcelam o pagamento?</button>
+    <div class="faq-answer">
+      <p>Sim, trabalhamos com condições especiais de parcelamento, que podem variar conforme o projeto.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contato -->
+<section id="contato" class="contato-section">
+  <div class="container">
+    <h2>Contato</h2>
+    <p>Entre em contato conosco! Responderemos o mais rápido possível.</p>
+    <form id="contatoForm" class="contato-form" aria-label="Formulário de contato">
+      <input type="text" name="nome" placeholder="Seu nome" required aria-label="Nome">
+      <input type="email" name="email" placeholder="Seu email" required aria-label="Email">
+      <input type="tel" name="telefone" placeholder="Telefone (opcional)" aria-label="Telefone">
+      <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required aria-label="Mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+     <!-- Mensagem de confirmação (inicialmente oculta) -->
+    <p id="confirmacao" style="display:none; color:green; margin-top:10px;">
+      ✅ Sua mensagem foi enviada com sucesso! Entraremos em contato em breve.
+    </p>
+  </div>
+  
+</section>
+
+<!-- Rodapé -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>WS Marcenaria</h3>
+      <ul>
+        <li>✨"Mais do que móveis, criamos peças únicas para você. Entre em contato e comece seu projeto agora!"</li>
+        <li>📍 Av. Srg. da Aeronáutica Plínio F. Gonçalves, 67 - Cidade Jardim Cumbica - Guarulhos, SP</li>
+        <li>📞 (11) 9758-2419</li>
+        <li>✉️ ws_marcenaria@gmail.com</li>
+        <li>Horario de funcionamento : Segunda á Sexta das 9:00 até ás 17:00</li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Siga-nos</h3>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/marcenaria_ws_/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/5511975892419" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.facebook.com/wsmarcenaria.moveisestilizados" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Desenvolvido por Pedro Henrique Sá Pinheiro <br><br>  
+    © 2025 WS Marcenaria. Todos os direitos reservados.
+    <br><br>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="styles/javascript/java.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Reset e corpo */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin:0;
+  padding-top: 60px; /* altura da navbar fixa */
+  background:#f0f0f0;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #7c5f38; /* marrom claro */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 20px;
+}
+
+.logo {
+  font-size:24px;
+  font-weight:bold;
+  color:#333;
+}
+
+.nav-links {
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links li a {
+  position: relative;
+  text-decoration:none;
+  color:#ffffff;
+  font-weight:500;
+  padding-bottom:5px;
+  transition: color 0.3s;
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px; /* altura do traço */
+  background-color: #8B4513; /* marrom madeira */
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+
+/* Botão hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+  width: 32px;
+  height: 26px;
+  justify-content: center;
+  position: fixed;
+  top: 20px;
+  right: 35px; /* canto direito */
+  z-index: 1100;
+  background: transparent; /* sem fundo */
+  border: none;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #333; /* cor marrom escuro */
+  border-radius: 3px;
+  transition: all 0.4s ease;
+}
+
+/* Animação para virar "X" */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Menu responsivo */
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -60%; /* escondido fora da tela */
+    width: 60%;  
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background: #D2B48C; /* fundo marrom/bege */
+    gap: 20px;
+    padding: 80px 30px 30px; 
+    transition: right 0.4s ease, opacity 0.3s ease;
+    box-shadow: -6px 0 20px rgba(0,0,0,0.25);
+    z-index: 1000;
+
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .nav-links.active {
+    right: 0;   /* aparece */
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* Links dentro do menu */
+  .nav-links a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333; /* texto escuro para contraste */
+    transition: color 0.3s ease, transform 0.2s ease;
+  }
+
+  .nav-links a:hover {
+    color: #fff; /* branco no hover */
+    transform: translateX(5px);
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+/*Botão do whatsapp*/
+
+.whatsapp-float {
+    position: fixed;
+    right: 16px;       /* ajuste conforme necessário */
+    bottom: 16px;      /* ajuste conforme necessário */
+    width: 56px;
+    height: 56px;
+    border-radius: 9999px;
+    background: #25D366;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    z-index: 9999;
+    text-decoration: none;
+    transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+  }
+  .whatsapp-float:focus { outline: 2px solid #ccefdc; outline-offset: 3px; }
+  @media (hover:hover) {
+    .whatsapp-float:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 12px 28px rgba(0,0,0,.24); }
+  }
+  /* animação leve de pulso (opcional) */
+  @keyframes wpp-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(37,211,102,.4);} 50% { box-shadow: 0 0 0 10px rgba(37,211,102,0);} }
+  /* habilite a linha abaixo se quiser pulso suave */
+  /* .whatsapp-float { animation: wpp-pulse 2.4s infinite; } */
+
+/* Section Banner */
+.banner-section {
+  width: 100%;   /* largura total */
+  position: relative;
+  height: calc(100vh - 80px); /* ou 100vh se quiser fullscreen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+
+/* Imagem de fundo */
+.banner-section img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2; /* joga ainda mais para trás */
+}
+
+/* Overlay escuro */
+.banner-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5); /* preto com 50% de opacidade */
+  z-index: -1; /* fica entre a imagem e o texto */
+}
+
+/* Conteúdo central */
+/* Conteúdo central com fade-in */
+.banner-content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+  opacity: 0; /* começa invisível */
+  animation: fadeInUp 1.5s ease-in-out forwards;
+  animation-delay: 0.5s; /* entra meio segundo depois */
+}
+
+/* Animação */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px); /* sobe suavemente */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.banner-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.banner-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn-banner {
+  display: inline-block;
+  background-color: #8B4513; /* marrom madeira */
+  color: white;
+  padding: 12px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-banner:hover {
+  background-color: #A0522D; /* marrom mais claro */
+  transform: scale(1.05);
+}
+
+/* Animação do conteúdo do banner */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Services Section */
+.services-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f9f5f0; /* tom claro neutro */
+}
+
+.services-section h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #8B4513; /* marrom madeira */
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 15px;
+  width: 250px;
+  padding: 25px 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.service-card i {
+  font-size: 50px;
+  color: #b5651d; /* tom amadeirado */
+  margin-bottom: 15px;
+  display: block;
+}
+
+
+.service-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.service-card p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Responsividade */
+@media (max-width:768px) {
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.sobre-nos-section {
+  padding: 80px 20px;
+  font-family: 'Poppins', sans-serif;
+  background-size: cover;
+  position: relative;
+}
+
+/* Flex container */
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+/* Texto */
+.sobre-texto {
+  flex: 1 1 400px;
+  max-width: 600px;
+  text-align: left;
+  padding: 30px;
+  background: rgba(255, 248, 242, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 1s ease-out;
+}
+
+.sobre-texto.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.sobre-texto h2 {
+  font-size: 2.8em;
+  color: #4B2E0F;
+  margin-bottom: 5px;
+}
+
+.decorative-line {
+  width: 80px;
+  height: 4px;
+  background-color: #D2A679;
+  margin: 10px 0 20px 0;
+  border-radius: 2px;
+}
+
+.sobre-texto h3 {
+  font-size: 1.6em;
+  color: #6B4C3B;
+  margin-bottom: 20px;
+}
+
+.sobre-texto p {
+  color: #5a4031;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.marcenaria-destaques {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.marcenaria-destaques li {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  color: #4B2E0F;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.marcenaria-destaques li.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.marcenaria-destaques i {
+  color: #D2A679;
+  margin-right: 10px;
+}
+
+/* Imagem */
+.sobre-img {
+  flex: 1 1 400px;
+  text-align: center;
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 1s ease-out;
+}
+
+.sobre-img.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.sobre-img img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  border: 5px solid #D2A679;
+}
+
+/* Botão */
+.btn.animate-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #8B4513;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+
+.btn.animate-btn.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ======= MEDIA QUERIES ======= */
+@media (max-width: 1024px) {
+  .flex-container {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+  }
+  .sobre-texto, .sobre-img {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .sobre-texto h2 {
+    font-size: 2.4em;
+  }
+  .sobre-texto h3 {
+    font-size: 1.4em;
+  }
+}
+
+@media (max-width: 480px) {
+  .sobre-nos-section {
+    padding: 50px 15px;
+  }
+  .sobre-texto h2 {
+    font-size: 2em;
+  }
+  .sobre-texto h3 {
+    font-size: 1.2em;
+  }
+  .marcenaria-destaques li {
+    font-size: 1em;
+  }
+  .btn.animate-btn {
+    padding: 10px 20px;
+  }
+}
+
+   .valores-section {
+       padding: 60px 20px;
+      background: linear-gradient(to bottom, #f9fafb, #ffffff);
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+      color: #222;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      padding: 40px 30px;
+      text-align: center;
+      border-top: 6px solid;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .icon {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 20px auto;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon svg {
+      width: 40px;
+      height: 40px;
+      stroke-width: 2;
+    }
+
+    .missao {
+      border-color: #2563eb; /* azul */
+    }
+
+    .missao .icon {
+      background: #dbeafe;
+      color: #2563eb;
+    }
+
+    .visao {
+      border-color: #16a34a; /* verde */
+    }
+
+    .visao .icon {
+      background: #dcfce7;
+      color: #16a34a;
+    }
+
+    .card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      color: #111;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+/* galeria Section */
+
+.cards-section {
+  padding: 80px 20px;
+  background: #f9f5f0; /* tom neutro claro */
+}
+
+.cards-section .section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #8B4513; /* marrom madeira */
+}
+
+#galeria h3 {
+  text-align: center;
+  margin-bottom: 20px; /* opcional */
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+/* Cards com animação */
+.card {
+  width:300px;
+  border-radius:12px;
+  overflow:hidden;
+  background:white;
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+  cursor:pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  text-align:center;
+  position:relative;
+}
+.card:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.35);
+}
+.card img {
+  width:100%;
+  display:block;
+  border-radius:12px;
+  transition: transform 0.4s ease;
+}
+.card:hover img {
+  transform: scale(1.1);
+}
+.card-content { padding:15px; }
+
+/* Moldura / Modal */
+.frame-modal {
+  display: none; /* sempre escondido por padrão */
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.frame-content {
+  position: relative;
+  background:white;
+  border-radius:15px;
+  max-width:80%;
+  max-height:80%;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:10px;
+  animation:fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity:0; transform:scale(0.95);}
+  to { opacity:1; transform:scale(1);}
+}
+
+.frame-content img {
+  max-width:100%;
+  max-height:70vh;
+  border-radius:10px;
+  transition: transform 0.3s;
+}
+.frame-content img:hover { transform: scale(1.05); }
+
+/* Setas */
+.arrow {
+  position:absolute;
+  top:50%;
+  font-size:40px;
+  color:white;
+  font-weight:bold;
+  padding:10px;
+  cursor:pointer;
+  user-select:none;
+  transform:translateY(-50%);
+  text-shadow:0 2px 10px rgba(0,0,0,0.7);
+}
+.arrow.left { left:10px; }
+.arrow.right { right:10px; }
+
+/* Botão fechar */
+.close-frame {
+  position:absolute; top:15px; right:25px;
+  font-size:30px; color:white; font-weight:bold; cursor:pointer;
+}
+ 
+/*Projetos em destaque*/
+
+.projetos-section {
+  padding: 60px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.projetos-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #4B2E0F;
+}
+
+.projetos-section .subtitulo {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.projeto-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.projeto-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.projeto-content {
+  padding: 20px;
+}
+
+.projeto-content h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.projeto-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.projeto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* CTA */
+.cta-projetos {
+  margin-top: 40px;
+}
+
+.cta-projetos h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.cta-projetos p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.btn-cta {
+  display: inline-block;
+  background: #16a34a;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-cta:hover {
+  background: #15803d;
+  transform: scale(1.05);
+}
+/* ======== ESTILO DO CARROSSEL ======== */
+.testimonials {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.container-testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.container-testimonials p {
+  margin-bottom: 30px;
+  color: #666;
+}
+
+/* Card do carrossel */
+.testimonial-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 40px 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-track {
+  position: relative;
+  min-height: 200px; /* evita pular quando troca */
+}
+
+.testimonial-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  pointer-events: none;
+}
+
+.testimonial-slide.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  position: relative;
+  pointer-events: auto;
+}
+
+.testimonial-slide p {
+  font-style: italic;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.cliente-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cliente-info img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cliente-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.cliente-info span {
+  font-size: 0.9rem;
+  color: #777;
+}
+/*BLOG*/
+.blog-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.blog-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #3e2f1c;
+}
+
+.blog-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Sempre 3 colunas no desktop */
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* animação em sequência */
+.card:nth-child(1) { animation-delay: 0.2s; }
+.card:nth-child(2) { animation-delay: 0.4s; }
+.card:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  margin: 0 0 10px;
+  color: #2b1d0e;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.toggle-btn {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  background: #8b5e34;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #6e4726;
+}
+
+/* Texto escondido com animação */
+.extra {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.extra.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.card.expanded .extra {
+  max-height: 500px;
+}
+
+.card.expanded .toggle-btn {
+  background: #444;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .blog-section {
+    padding: 30px 15px;
+  }
+
+  .blog-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .blog-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas no tablet */
+  }
+
+  .card img {
+    height: 160px;
+  }
+
+  .card-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .card-content p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  .blog-section {
+    padding: 20px 10px;
+  }
+
+  .blog-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .blog-cards {
+    grid-template-columns: 1fr; /* Uma coluna no celular */
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .card-content {
+    padding: 15px;
+  }
+
+  .card-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .card-content p {
+    font-size: 0.85rem;
+  }
+
+  .toggle-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+
+/*FAQ*/
+
+.faq {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .faq h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #4A2C1D; /* tom madeira escura */
+  }
+
+  .faq-item {
+    border-bottom: 1px solid #d9c9b6;
+    margin-bottom: 10px;
+  }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 15px;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #3b2a21;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .faq-question:hover {
+    color: #8B5E3C;
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    padding: 0 15px;
+  }
+
+  .faq-answer p {
+    color: #5a4636;
+    margin: 10px 0;
+    line-height: 1.6;
+  }
+
+  .faq-item.active .faq-answer {
+    max-height: 200px; /* altura suficiente para o texto */
+    padding: 10px 15px;
+  }
+
+
+/*Secton contato*/
+
+
+.contato-section {
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.contato-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.contato-section p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto 20px auto;
+}
+
+.contato-form input,
+.contato-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contato-form button {
+  padding: 12px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contato-form button:hover {
+  background-color: #0056b3;
+}
+
+.contato-extra {
+  margin-top: 20px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebe5d;
+}
+
+/*Footer*/
+
+/* Footer geral */
+.footer {
+  background-color: #1a1a1a;
+  color: #ccc;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Container central */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Seções */
+.footer-section h2.logo {
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-section p,
+.footer-section ul li {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Links */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #fbbf24; /* Amarelo madeira */
+}
+
+/* Redes sociais */
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 22px;
+  color: #ccc;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fbbf24; /* Amarelo madeira */
+  transform: scale(1.2);
+}
+
+/* Rodapé inferior */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 15px;
+  font-size: 13px;
+  border-top: 1px solid #333;
+  color: #888;
+}
+
+
+
+
+// ============================
+// MENU HAMBURGER
+// ============================
+const hamburger = document.querySelector(".hamburger");
+const navLinks = document.querySelector(".nav-links");
+
+if (hamburger && navLinks) {
+  function toggleMenu() {
+    hamburger.classList.toggle("active");
+    navLinks.classList.toggle("active");
+  }
+
+  function closeMenu() {
+    hamburger.classList.remove("active");
+    navLinks.classList.remove("active");
+  }
+
+  hamburger.addEventListener("click", toggleMenu);
+
+  // Fecha ao clicar em link do menu
+  navLinks.addEventListener("click", e => {
+    if (e.target.tagName === "A") closeMenu();
+  });
+
+  // Fecha ao clicar fora
+  document.addEventListener("click", e => {
+    if (navLinks.classList.contains("active") &&
+        !navLinks.contains(e.target) &&
+        !hamburger.contains(e.target)) {
+      closeMenu();
+    }
+  });
+}
+
+
+// ============================
+// SECTION SOBRE NÓS
+// ============================
+const sobreTexto = document.querySelector('.sobre-texto');
+const sobreImg = document.querySelector('.sobre-img');
+const destaques = document.querySelectorAll('.marcenaria-destaques li');
+const sobreBtn = document.querySelector('.btn.animate-btn');
+const sobreSection = document.querySelector('.sobre-nos-section');
+
+if (sobreSection) {
+  window.addEventListener('scroll', () => {
+    const sectionTop = sobreSection.getBoundingClientRect().top;
+    const screenPosition = window.innerHeight / 1.2;
+
+    if (sectionTop < screenPosition) {
+      sobreTexto?.classList.add('visible');
+      sobreImg?.classList.add('visible');
+      sobreBtn?.classList.add('visible');
+      destaques.forEach((li, i) =>
+        setTimeout(() => li.classList.add('visible'), i * 200)
+      );
+    }
+  });
+}
+
+
+// ============================
+// MODAL GALLERY
+// ============================
+const galleryCards = document.querySelectorAll('.card[data-images]');
+const frameModal = document.getElementById('frameModal');
+const frameImage = document.getElementById('frameImage');
+const closeFrame = document.getElementById('closeFrame');
+const prevBtn = document.getElementById('prev');
+const nextBtn = document.getElementById('next');
+
+let currentGallery = [];
+let currentIndex = 0;
+
+function showImage(index) {
+  if (!currentGallery.length) return;
+  if (index < 0) index = currentGallery.length - 1;
+  if (index >= currentGallery.length) index = 0;
+  currentIndex = index;
+  if (frameImage) frameImage.src = currentGallery[currentIndex];
+}
+
+if (galleryCards.length && frameModal && frameImage) {
+  galleryCards.forEach(card => {
+    card.addEventListener('click', () => {
+      const images = card.dataset.images;
+      if (!images) return;
+      currentGallery = JSON.parse(images);
+      if (!currentGallery.length) return;
+      currentIndex = 0;
+      showImage(currentIndex);
+      frameModal.style.display = 'flex';
+    });
+  });
+
+  prevBtn?.addEventListener('click', () => showImage(currentIndex - 1));
+  nextBtn?.addEventListener('click', () => showImage(currentIndex + 1));
+  closeFrame?.addEventListener('click', () => frameModal.style.display = 'none');
+
+  frameModal.addEventListener('click', e => {
+    if (e.target === frameModal) frameModal.style.display = 'none';
+  });
+
+  document.addEventListener('keydown', e => {
+    if (frameModal.style.display !== 'flex') return;
+    if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+    if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+    if (e.key === 'Escape') frameModal.style.display = 'none';
+  });
+}
+
+
+// ============================
+// TESTIMONIALS
+// ============================
+document.addEventListener("DOMContentLoaded", () => {
+  // ==== Animação de entrada dos cards ====
+  const testimonialCards = document.querySelectorAll(".card-testimonial");
+
+  if (testimonialCards.length) {
+    function showCardsOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+      testimonialCards.forEach(card => {
+        if (card.getBoundingClientRect().top < triggerBottom) {
+          card.classList.add("visible");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", showCardsOnScroll);
+    showCardsOnScroll();
+  }
+
+  // ==== Carrossel ====
+  const slides = document.querySelectorAll(".card-testimonial");
+  let currentIndex = 0;
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove("active");
+      if (i === index) {
+        slide.classList.add("active");
+      }
+    });
+  }
+
+  // exibe o primeiro logo de cara
+  showSlide(currentIndex);
+
+  // troca automática a cada 5s
+  if (slides.length > 1) {
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % slides.length;
+      showSlide(currentIndex);
+    }, 5000);
+  }
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const slides = document.querySelectorAll(".testimonial-slide");
+  let currentIndex = 0;
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove("active");
+      if (i === index) slide.classList.add("active");
+    });
+  }
+
+  // mostrar primeiro
+  showSlide(currentIndex);
+
+  // troca automática
+  if (slides.length > 1) {
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % slides.length;
+      showSlide(currentIndex);
+    }, 5000);
+  }
+});
+
+// ============================
+// BLOG (Ler mais/menos)
+// ============================
+const toggleButtons = document.querySelectorAll(".toggle-btn");
+
+if (toggleButtons.length) {
+  toggleButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const card = btn.closest(".card");
+      const extraContent = card.querySelector(".extra");
+
+      // Fecha outros
+      document.querySelectorAll(".card .extra.open").forEach(extra => {
+        if (extra !== extraContent) {
+          extra.classList.remove("open");
+          const toggle = extra.parentElement.querySelector(".toggle-btn");
+          if (toggle) toggle.textContent = "Ler mais";
+        }
+      });
+
+      // Alterna atual
+      extraContent.classList.toggle("open");
+      btn.textContent = extraContent.classList.contains("open") ? "Ler menos" : "Ler mais";
+    });
+  });
+}
+
+
+// ============================
+// FAQ (Accordion)
+// ============================
+const questions = document.querySelectorAll(".faq-question");
+
+if (questions.length) {
+  questions.forEach(q => {
+    q.addEventListener("click", () => {
+      const parent = q.parentElement;
+      document.querySelectorAll(".faq-item.active").forEach(item => {
+        if (item !== parent) item.classList.remove("active");
+      });
+      parent.classList.toggle("active");
+    });
+  });
+}
+
+
+// ============================
+// FORM CONTATO -> WhatsApp
+// ============================
+const contatoForm = document.getElementById("contatoForm");
+const confirmacao = document.getElementById("confirmacao");
+
+if (contatoForm) {
+  contatoForm.addEventListener("submit", e => {
+    e.preventDefault();
+
+    const nome = contatoForm.querySelector('input[name="nome"]')?.value || "";
+    const email = contatoForm.querySelector('input[name="email"]')?.value || "";
+    const telefone = contatoForm.querySelector('input[name="telefone"]')?.value || "";
+    const mensagem = contatoForm.querySelector('textarea[name="mensagem"]')?.value || "";
+
+    const phone = "5511951498948"; // seu número WhatsApp
+    const texto = `👤 Nome: ${nome}\n📧 Email: ${email}\n📞 Telefone: ${telefone || "Não informado"}\n💬 Mensagem: ${mensagem}`;
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent(texto)}`;
+
+    window.open(url, "_blank");
+
+    if (confirmacao) confirmacao.style.display = "block";
+    contatoForm.reset();
+  });
+}
+
+
+// ============================
+// SCROLL SUAVE
+// ============================
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", e => {
+    e.preventDefault();
+    const target = document.querySelector(anchor.getAttribute("href"));
+    if (target) target.scrollIntoView({ behavior: "smooth" });
+  });
+});
+
