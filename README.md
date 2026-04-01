@@ -11,7 +11,7 @@ O site conta com diversas seções estratégicas, como apresentação da empresa
 <img width="1904" height="913" alt="image" src="https://github.com/user-attachments/assets/6e21ed6b-71b1-4207-8efc-ea5b1a103726" />
 
 
-<br>
+
 🚀 Funcionalidades
 Navegação responsiva com menu mobile (hamburger)
 Banner principal com chamada para ação
